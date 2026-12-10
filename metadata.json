@@ -1,0 +1,6 @@
+{
+  "name": "OfflinePay",
+  "description": "Offline UPI payments via *99# USSD and UPI 123Pay IVR calls with live SMS confirmation tracking and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
