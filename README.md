@@ -50,11 +50,7 @@ Android APK:
 
 "Download Offline_Pay – Latest Release" (https://github.com/CyberZenAbdul/offline_pay/releases/latest)
 
-Download the APK, install it on a compatible Android device and explore the application.
-
-🖼️ Application Screenshots
-
-Application screenshots will be added here.
+Download the APK, install it on a compatible Android device and explore the application
 
 🎯 Project Goal
 
@@ -65,8 +61,6 @@ To explore accessible, reliable and innovative digital payment solutions for peo
 Developed by: CyberZenAbdul
 
 GitHub: https://github.com/CyberZenAbdul
-
-Project Repository: https://github.com/CyberZenAbdul/offline_pay
 
 💬 Feedback & Contributions
 
